@@ -1,2 +1,2 @@
 # git-rebase-
-Collaborator added this line on the remote main branch
+"Collaborator added this on the remote main branch"
